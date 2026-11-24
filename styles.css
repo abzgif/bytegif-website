@@ -2287,3 +2287,62 @@ footer .foot-links a:hover svg {
   gap: 9px !important;
   transform: translateY(-1px);
 }
+
+/* Article Figures & Screenshots */
+.article-figure {
+  margin: 2.4em 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.article-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.article-figure figcaption {
+  padding: 12px 18px;
+  font-size: 13.5px;
+  color: var(--text-soft);
+  background: var(--surface-2);
+  border-top: 1px solid var(--line);
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Inline Code & Code Blocks in Articles */
+.article-body code {
+  font-size: 0.88em;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  color: var(--brand-blue);
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.article-body pre {
+  margin: 1.8em 0;
+  padding: 16px 20px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow-x: auto;
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.article-body pre code {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--text);
+  font-size: inherit;
+}
+
