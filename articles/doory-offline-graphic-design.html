@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doory Offline: A Private Graphic Design Editor for Five Platforms — ByteGif</title>
+  <meta name="description"
+    content="Meet Doory Offline, an open-source graphic design editor for macOS, Windows, Linux, Android, and iOS, with local projects, offline AI background removal, and flexible exports.">
+  <link rel="canonical" href="https://bytegif.com/articles/doory-offline-graphic-design.html">
+  <link rel="icon" href="../images/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="icon" href="../images/favicon-32.png" sizes="32x32" type="image/png">
+  <meta name="theme-color" content="#fafafa">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Doory Offline: A Private Graphic Design Editor for Five Platforms">
+  <meta property="og:description"
+    content="An open-source design workspace with local projects, offline AI background removal, and builds for desktop and mobile.">
+  <meta property="og:url" content="https://bytegif.com/articles/doory-offline-graphic-design.html">
+  <meta property="og:image" content="https://bytegif.com/images/doory-offline.webp">
+  <script>
+    (function () {
+      const saved = localStorage.getItem('bytegif-theme');
+      if (saved === 'dark' || saved === 'light') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="article-page">
+  <header class="site-header">
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="../index.html">
+          <img src="../images/main-logo.png" alt="ByteGif logo">
+          ByteGif
+        </a>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../apps.html">Directory</a></li>
+          <li><a href="./" class="active">Articles</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="nav-cta" href="https://github.com/abzgif/doory-offline/releases/latest"
+            target="_blank" rel="noopener noreferrer">Get Doory Offline</a>
+          <button class="theme-toggle" type="button" aria-label="Toggle dark or light mode" title="Toggle theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </button>
+          <button class="menu-btn" aria-label="Open menu">☰</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="article-detail-wrap">
+      <div class="article-breadcrumbs" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span>/</span>
+        <a href="./">Articles</a>
+        <span>/</span>
+        <span>Doory Offline</span>
+      </div>
+
+      <div class="article-header">
+        <div class="article-meta-row">
+          <span class="article-card__tag">Creative Tools</span>
+          <span class="article-card__time">6 min read</span>
+          <span class="article-card__time">Published Nov 30, 2026</span>
+        </div>
+        <h1>Doory Offline: A Private Graphic Design Editor for Five Platforms</h1>
+        <p class="article-lead">
+          Doory Offline brings a full graphic design workspace to macOS, Windows, Linux, Android, and iOS. It is open source and designed to keep projects, assets, and editing on your device instead of requiring a cloud account.
+        </p>
+        <div class="article-author-bar">
+          <div class="article-author-info">
+            <div class="article-author-avatar">BG</div>
+            <div>
+              <strong>ByteGif Editorial</strong>
+              <div style="font-size: 12px; color: var(--text-soft);">Apps &amp; Creative Tools</div>
+            </div>
+          </div>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px;">Product Overview</span>
+        </div>
+      </div>
+
+      <article class="article-body">
+        <p>
+          Many design tools are built around a web account and a remote workspace. That can be convenient, but it is not ideal if you want to work without a connection or keep drafts and project files under your own control. <strong>Doory Offline</strong> takes a different approach: it packages a graphic design editor as a native app for desktop and mobile, with offline-first storage and tools that run locally.
+        </p>
+
+        <p>
+          The app is based on <a href="https://github.com/shaongitbd/doory" target="_blank" rel="noopener noreferrer">Doory</a> and packaged with Tauri v2. The project is distributed from its <a href="https://github.com/abzgif/doory-offline" target="_blank" rel="noopener noreferrer">GitHub repository</a>, where you can browse the source, read build instructions, report issues, and find releases.
+        </p>
+
+        <div class="article-callout tip">
+          <div class="article-callout__title">
+            <span>💡</span> Offline by design
+          </div>
+          <p>
+            Projects, brand kits, version snapshots, and design notes are kept locally in IndexedDB. You can export and restore work with a portable <code>.doory</code> file, rather than relying on a hosted account.
+          </p>
+        </div>
+
+        <h2>A stocked workspace for everyday design</h2>
+
+        <p>
+          A blank canvas is more useful when it comes with a practical starting kit. Doory Offline bundles <strong>572 vector elements</strong> across 12 CC0 SVG packs, covering things like shapes, lines, frames, masks, arrows, badges, charts, patterns, lettering, and social or interface icons. It also includes 13 groups of canvas size presets to help get common formats started quickly.
+        </p>
+
+        <p>
+          Typography is designed to work offline too. The app bundles variable fonts including Inter, Plus Jakarta Sans, Nunito, Fraunces, and Caveat, and can use local system fonts. You can also import custom <code>.ttf</code>, <code>.otf</code>, <code>.woff</code>, and <code>.woff2</code> font files.
+        </p>
+
+        <h2>Background removal that runs on your device</h2>
+
+        <p>
+          One of the more distinctive features is offline AI background removal. Doory Offline includes the small U²-Net model as an ONNX file and runs it locally through ONNX Runtime Web. There is no API key to configure and no image upload to a background-removal service. The included model is identified by the project as Apache-2.0 licensed.
+        </p>
+
+        <p>
+          Keeping this feature local can be useful when working with personal photos or when designing somewhere with unreliable internet. Like other local processing, the AI feature still depends on the capabilities and resources of the device running the app.
+        </p>
+
+        <h2>Export in the format you need</h2>
+
+        <p>
+          Finished designs can be exported client-side as <strong>PNG, JPG, SVG, PDF, MP4, WebM, or GIF</strong>, using the native system save dialog. That makes the editor useful for more than static graphics, while keeping the export flow close to the platform you are already using.
+        </p>
+
+        <h2>Available on desktop and mobile</h2>
+
+        <div class="article-table-wrap">
+          <table class="article-table">
+            <thead>
+              <tr>
+                <th>Platform</th>
+                <th>Package</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="featured-row">
+                <td><strong>macOS</strong></td>
+                <td>Universal DMG</td>
+                <td>Apple Silicon and Intel</td>
+              </tr>
+              <tr>
+                <td><strong>Windows</strong></td>
+                <td>Setup EXE or MSI</td>
+                <td>WebView2 is required</td>
+              </tr>
+              <tr>
+                <td><strong>Linux</strong></td>
+                <td>AppImage or DEB</td>
+                <td>x64 builds</td>
+              </tr>
+              <tr>
+                <td><strong>Android</strong></td>
+                <td>APK</td>
+                <td>ARM64; supports Doory file export and import</td>
+              </tr>
+              <tr>
+                <td><strong>iOS</strong></td>
+                <td>Unsigned IPA</td>
+                <td>Sideload with Xcode, AltStore, or SideStore</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          Every official build is linked from the project's <a href="https://github.com/abzgif/doory-offline/releases/latest" target="_blank" rel="noopener noreferrer">latest GitHub release</a>. The app includes a GitHub updater that checks for releases and downloads updates, so checking for or installing an update does require an internet connection even though designing and saving projects are intended to work offline.
+        </p>
+
+        <div class="article-callout warning">
+          <div class="article-callout__title">
+            <span>⚠️</span> A note about sharing work
+          </div>
+          <p>
+            The project focuses on offline local work; it does not advertise a hosted collaboration or automatic cross-device sync service. To move a design between devices, use the project's <code>.doory</code> backup and restore workflow.
+          </p>
+        </div>
+
+        <h2>Who might find it useful?</h2>
+
+        <p>
+          Doory Offline is worth a look if you want a cross-platform canvas editor, prefer keeping design files local, or need an editor that remains usable away from a reliable connection. The bundled vectors, fonts, presets, and local background remover also give new projects a useful set of built-in starting points.
+        </p>
+
+        <p>
+          If you depend on cloud collaboration or want to switch seamlessly between devices without exporting files, check the project details before adopting it as your main workspace. Likewise, iOS users should note that the available IPA is unsigned and needs to be sideloaded.
+        </p>
+
+        <h2>Open source, with attribution</h2>
+
+        <p>
+          Doory Offline is licensed under the Attribution Assurance License. Its repository preserves the license and notices, and includes required credit to Doory's creator and maintainer, Siam. If you redistribute or build on the project, review the repository's <a href="https://github.com/abzgif/doory-offline/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">license</a> and <a href="https://github.com/abzgif/doory-offline/blob/main/NOTICE" target="_blank" rel="noopener noreferrer">notice</a> files.
+        </p>
+
+        <div class="app-spotlight">
+          <div class="app-spotlight__header">
+            <div class="app-spotlight__brand">
+              <img class="app-spotlight__icon" src="../images/doory-offline.webp" alt="Doory Offline app icon">
+              <div class="app-spotlight__title-wrap">
+                <h4>Doory Offline</h4>
+                <div class="app-spotlight__tagline">Offline graphic design editor · macOS, Windows, Linux, Android &amp; iOS</div>
+              </div>
+            </div>
+            <span class="app-spotlight__badge">Open Source</span>
+          </div>
+          <p class="app-spotlight__content">
+            Create locally with bundled assets, on-device background removal, and exports for still images and video.
+          </p>
+          <div class="app-spotlight__actions">
+            <a href="../doory-offline/" class="btn-primary">Explore Doory Offline →</a>
+            <a href="https://github.com/abzgif/doory-offline/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-ghost">Download latest release →</a>
+          </div>
+        </div>
+
+        <div class="article-footer-card">
+          <img src="../images/main-logo.png" alt="ByteGif studio logo" class="bio-avatar">
+          <div>
+            <h4>About ByteGif Software Studio</h4>
+            <p>
+              ByteGif builds practical apps and privacy-first tools for Android, macOS, Windows, Linux, and the web.
+            </p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="../index.html">
+        <img src="../images/main-logo.png" alt="ByteGif logo">
+        ByteGif
+      </a>
+      <p>© 2026 ByteGif. Practical guides for thoughtful software.</p>
+      <div class="foot-links">
+        <a href="../index.html">Home</a>
+        <a href="../apps.html">Apps</a>
+        <a href="./">Articles</a>
+        <a href="mailto:bytegif@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const themeBtn = document.querySelector('.theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          const root = document.documentElement;
+          const current = root.getAttribute('data-theme');
+          const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const isDark = current ? current === 'dark' : systemDark;
+          const next = isDark ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          localStorage.setItem('bytegif-theme', next);
+        });
+      }
+
+      const menuBtn = document.querySelector('.menu-btn');
+      const navUl = document.querySelector('nav ul');
+      if (menuBtn && navUl) {
+        menuBtn.addEventListener('click', () => {
+          navUl.classList.toggle('active');
+          menuBtn.textContent = navUl.classList.contains('active') ? '✕' : '☰';
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>
